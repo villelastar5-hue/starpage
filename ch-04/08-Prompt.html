@@ -1,24 +1,36 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript Prompt</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<button onclick="pBox()">Click me to bring up a Prompt Box</button>
+    <h1 style="text-align:center;">JavaScript Prompt</h1>
 
-<p id="p1"></p>
+    <script>
+        document.write(menu);
+    </script>
 
-<script>
-function pBox()
-{
-    var msg;
-    var name=prompt("What is your name? ","Enter Your Name");
-    if (name!=null)
-    {
-        msg="Hello " + name + "! Welcome to the world of JS";
-        document.getElementById("p1").innerHTML=msg;
-    }
-}
-</script>
+    <button onclick="pBox()">Click me to bring up a Prompt Box</button>
+
+    <p id="p1"></p>
+
+    <script>
+        function pBox()
+        {
+            var msg;
+            var name=prompt("What is your name? ","Enter Your Name");
+
+            if (name!=null)
+            {
+                msg="Hello " + name + "! Welcome to the world of JS";
+                document.getElementById("p1").innerHTML=msg;
+            }
+        }
+    </script>
 
 </body>
 </html>
