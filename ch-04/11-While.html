@@ -1,30 +1,41 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript While Loop</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<button onclick="wLoop()">Click Me</button>
+    <h1 style="text-align:center;">JavaScript While Loop</h1>
 
-<p id="p1"></p>
+    <script>
+        document.write(menu);
+    </script>
 
-<script>
-function wLoop()
-{
-    var a="",i=1,c=true;
+    <button onclick="wLoop()">Click Me</button>
 
-    while (c==true)
-    {
-        a=a + "This is loop number " + i + "<br>";
-        i++;
+    <p id="p1"></p>
 
-        if(i == 10){
-            c=false;
+    <script>
+        function wLoop()
+        {
+            var a="",i=1,c=true;
+
+            while (c==true)
+            {
+                a=a + "This is loop number " + i + "<br>";
+                i++;
+
+                if(i == 10){
+                    c=false;
+                }
+            }
+
+            document.getElementById("p1").innerHTML=a;
         }
-    }
-
-    document.getElementById("p1").innerHTML=a;
-}
-</script>
+    </script>
 
 </body>
 </html>
