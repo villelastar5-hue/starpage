@@ -1,27 +1,40 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript Confirm Box</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<button onclick="cbox()">Click me to display a confirm box</button>
+    <h1 style="text-align:center;">JavaScript Confirm Box</h1>
 
-<p id="p1"></p>
+    <script>
+        document.write(menu);
+    </script>
 
-<script>
-function cbox() {
-    var x;
-    var r=confirm("Click on a button!");
-    if (r==true)
-    {
-        x="You clicked OK!";
-    }
-    else
-    {
-        x="You clicked Cancel!";
-    }
-    document.getElementById("p1").innerHTML=x;
-}
-</script>
+    <button onclick="cbox()">Click me to display a confirm box</button>
+
+    <p id="p1"></p>
+
+    <script>
+        function cbox() {
+            var x;
+            var r=confirm("Click on a button!");
+
+            if (r==true)
+            {
+                x="You clicked OK!";
+            }
+            else
+            {
+                x="You clicked Cancel!";
+            }
+
+            document.getElementById("p1").innerHTML=x;
+        }
+    </script>
 
 </body>
 </html>
