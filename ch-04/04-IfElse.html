@@ -1,35 +1,47 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript If/Else</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<h3>Check Stock Level</h3>
+    <h1 style="text-align:center;">JavaScript If/Else</h1>
 
-<button onclick="StockLevel()">Click Me</button>
+    <script>
+        document.write(menu);
+    </script>
 
-<p id="stockStatus"></p>
+    <h3>Check Stock Level</h3>
 
-<script>
-function StockLevel()
-{
-    var stock=5;
-    var reorder=10;
+    <button onclick="StockLevel()">Click Me</button>
 
-    if (stock<reorder) {
-        Alert="Low";
-    }
-    else if (stock < 100)
-    {
-        Alert="Good";
-    }
-    else
-    {
-        Alert="High";
-    }
+    <p id="stockStatus"></p>
 
-    document.getElementById("stockStatus").innerHTML=Alert;
-}
-</script>
+    <script>
+        function StockLevel()
+        {
+            var stock=5;
+            var reorder=10;
+            var Alert;
+
+            if (stock<reorder) {
+                Alert="Low";
+            }
+            else if (stock < 100)
+            {
+                Alert="Good";
+            }
+            else
+            {
+                Alert="High";
+            }
+
+            document.getElementById("stockStatus").innerHTML=Alert;
+        }
+    </script>
 
 </body>
 </html>
