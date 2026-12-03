@@ -1,27 +1,38 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript Function</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<p>Click the button to create and display two variables.</p>
+    <h1 style="text-align:center;">JavaScript Function</h1>
 
-<button onclick="myVariables()">Click Me</button>
+    <script>
+        document.write(menu);
+    </script>
 
-<p id="number"></p>
-<p id="string"></p>
-<p id="boolean"></p>
+    <p>Click the button to create and display two variables.</p>
 
-<script>
-function myVariables()
-{
-    var ntotalAmount=1000;
-    var sService="Accountancy";
+    <button onclick="myVariables()">Click Me</button>
 
-    document.getElementById("number").innerHTML="Amount: "+ntotalAmount;
-    document.getElementById("string").innerHTML="Service: "+sService;
-    document.getElementById("boolean").innerHTML=(ntotalAmount == 1000);
-}
-</script>
+    <p id="number"></p>
+    <p id="string"></p>
+    <p id="boolean"></p>
+
+    <script>
+        function myVariables()
+        {
+            var ntotalAmount=1000;
+            var sService="Accountancy";
+
+            document.getElementById("number").innerHTML="Amount: "+ntotalAmount;
+            document.getElementById("string").innerHTML="Service: "+sService;
+            document.getElementById("boolean").innerHTML=(ntotalAmount == 1000);
+        }
+    </script>
 
 </body>
 </html>
