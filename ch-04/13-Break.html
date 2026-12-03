@@ -1,35 +1,46 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript Break & Continue</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<button onclick="BreakContinue()">Click Me</button>
+    <h1 style="text-align:center;">JavaScript Break & Continue</h1>
 
-<p id="p1"></p>
+    <script>
+        document.write(menu);
+    </script>
 
-<script>
-function BreakContinue()
-{
-    var a="",i=0;
+    <button onclick="BreakContinue()">Click Me</button>
 
-    for (i=1;i<10;i++)
-    {
-        if (i==5)
+    <p id="p1"></p>
+
+    <script>
+        function BreakContinue()
         {
-            continue;
+            var a="",i=0;
+
+            for (i=1;i<10;i++)
+            {
+                if (i==5)
+                {
+                    continue;
+                }
+
+                if (i==8)
+                {
+                    break;
+                }
+
+                a=a + "This is loop number " + i + "<br>";
+            }
+
+            document.getElementById("p1").innerHTML=a;
         }
-
-        if (i==8)
-        {
-            break;
-        }
-
-        a=a + "This is loop number " + i + "<br>";
-    }
-
-    document.getElementById("p1").innerHTML=a;
-}
-</script>
+    </script>
 
 </body>
 </html>
