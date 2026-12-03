@@ -1,30 +1,42 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript Do While Loop</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<button onclick="dwLoop()">Click Me</button>
+    <h1 style="text-align:center;">JavaScript Do While Loop</h1>
 
-<p id="p1"></p>
+    <script>
+        document.write(menu);
+    </script>
 
-<script type="text/javascript">
-function dwLoop()
-{
-    var a="",i=1,c=false;
+    <button onclick="dwLoop()">Click Me</button>
 
-    do
-    {
-        a=a + "This is loop number " + i + "<br>";
-        i++;
-        if(i == 10){
-            c=false;
+    <p id="p1"></p>
+
+    <script type="text/javascript">
+        function dwLoop()
+        {
+            var a="",i=1,c=false;
+
+            do
+            {
+                a=a + "This is loop number " + i + "<br>";
+                i++;
+
+                if(i == 10){
+                    c=false;
+                }
+            }
+            while (c==true);
+
+            document.getElementById("p1").innerHTML=a;
         }
-    }
-    while (c==true)
-
-    document.getElementById("p1").innerHTML=a;
-}
-</script>
+    </script>
 
 </body>
 </html>
