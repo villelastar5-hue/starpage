@@ -1,23 +1,36 @@
 
 <!DOCTYPE html>
 <html>
+<head>
+    <link rel="stylesheet" href="./main.css">
+    <title>JavaScript Iterative</title>
+    <script src="./script.js"></script>
+</head>
 <body>
 
-<button onclick="fLoop()">Click Me</button>
+    <h1 style="text-align:center;">JavaScript Iterative</h1>
 
-<p id="p1"></p>
+    <script>
+        document.write(menu);
+    </script>
 
-<script>
-function fLoop()
-{
-    var a=""; 
-    for (i=1;i<10;i++)
-    {
-        a=a + "The number is " + i + "<br>";
-    }
-    document.getElementById("p1").innerHTML=a;
-}
-</script>
+    <button onclick="fLoop()">Click Me</button>
+
+    <p id="p1"></p>
+
+    <script>
+        function fLoop()
+        {
+            var a="";
+
+            for (var i=1;i<10;i++)
+            {
+                a=a + "The number is " + i + "<br>";
+            }
+
+            document.getElementById("p1").innerHTML=a;
+        }
+    </script>
 
 </body>
 </html>
